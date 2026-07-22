@@ -1,0 +1,29 @@
+{
+  "properties": {
+    "category": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "dealId": {
+      "type": "string"
+    },
+    "learningType": {
+      "enum": [
+        "WhatWorked",
+        "WhatFailed",
+        "KeyInsight",
+        "Pattern",
+        "PlaybookUpdate"
+      ],
+      "type": "string"
+    },
+    "tags": {
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "DealLearning"
+}

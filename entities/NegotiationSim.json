@@ -1,0 +1,47 @@
+{
+  "properties": {
+    "counterpartyId": {
+      "type": "string"
+    },
+    "dealId": {
+      "type": "string"
+    },
+    "messages": {
+      "type": "string"
+    },
+    "performanceScore": {
+      "type": "number"
+    },
+    "recommendations": {
+      "type": "string"
+    },
+    "scenarioType": {
+      "enum": [
+        "InitialCall",
+        "OfferPresentation",
+        "ObjectionHandling",
+        "PriceNegotiation",
+        "TermsNegotiation",
+        "ClosingCall"
+      ],
+      "type": "string"
+    },
+    "simulationStatus": {
+      "enum": [
+        "NotStarted",
+        "InProgress",
+        "Completed"
+      ],
+      "type": "string"
+    },
+    "strengthsIdentified": {
+      "type": "string"
+    },
+    "weaknessesIdentified": {
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "NegotiationSim"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Monthly CFO Report",
+  "description": "Runs on the 1st of each month. Triggers the Self-Employed Edge OS CFO module \u2014 reviews capital position, pipeline value, ROI projections, and financial risks across the deal portfolio.",
+  "trigger": {
+    "condition": null,
+    "config": {
+      "trigger_type": "scheduled",
+      "events": [],
+      "schedule_mode": "recurring",
+      "cron_expression": "0 9 1 * *",
+      "one_time_date": null,
+      "timezone": "America/Los_Angeles",
+      "interval_value": null,
+      "interval_unit": null,
+      "interval_anchor": null,
+      "ends_type": "never",
+      "ends_on_date": null,
+      "ends_after_count": null
+    }
+  },
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "monthly_cfo_report",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "cfo_report": {
+          "call": "invoke_superagent_step",
+          "with": {
+            "message": "MONTHLY CFO REPORT \u2014 Self-Employed Edge OS Module 2\n\nRun the Monthly CFO Report for the Deal Intelligence Command Center. Do the following:\n\n1. Read all Deals (status = Active or Completed) from the Deal entity. Calculate: total capital deployed, total capital needed for active deals, expected ROI across portfolio, deals by risk score.\n\n2. Read all DealArtifacts to find term sheets and stress test reports for active deals. Summarize capital requirements.\n\n3. Read all RiskAlerts (status = Active) and assess financial risk exposure.\n\n4. Generate a Monthly CFO Report with these sections:\n   - CAPITAL POSITION: Available capital vs. committed capital\n   - PIPELINE VALUE: Total deal value in pipeline, by stage\n   - ROI PROJECTIONS: Expected returns across portfolio\n   - FINANCIAL RISKS: Capital exposure, thin-margin deals, high-risk structures\n   - RECOMMENDATIONS: Capital allocation priorities for next 30 days\n\n5. Save as a BusinessOperation entity (operationType = CFOReport, status = Completed).\n\n6. Create a Google Doc in the Business Operations folder (folder ID: 1arBCdAQRncXw4Bvr3v9IKod4tyCvO5u8).\n\n7. Report the summary to me with capital position and top financial priorities."
+          },
+          "then": "end",
+          "x-base44": {
+            "description": "1st of month financial review",
+            "title": "Monthly CFO Report"
+          }
+        }
+      }
+    ]
+  }
+}

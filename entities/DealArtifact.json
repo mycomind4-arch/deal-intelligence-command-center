@@ -1,0 +1,45 @@
+{
+  "properties": {
+    "artifactType": {
+      "enum": [
+        "TriageReport",
+        "PowerMap",
+        "PsychProfile",
+        "TermSheet",
+        "StressTestReport",
+        "CapitalMap",
+        "ExitStrategy",
+        "LegalCompliance",
+        "GoNoGoCertificate",
+        "ClosingPlaybook",
+        "ExecutionPlan",
+        "NegotiationScript",
+        "EmailSequence",
+        "IntelligenceHarvest",
+        "DecisionCertificate"
+      ],
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "dealId": {
+      "type": "string"
+    },
+    "driveDocId": {
+      "type": "string"
+    },
+    "promptUsed": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "version": {
+      "type": "number"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "DealArtifact"
+}

@@ -1,0 +1,49 @@
+{
+  "properties": {
+    "alertType": {
+      "enum": [
+        "Market",
+        "Financial",
+        "Legal",
+        "Counterparty",
+        "Operational",
+        "Timeline"
+      ],
+      "type": "string"
+    },
+    "dealId": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "recommendation": {
+      "type": "string"
+    },
+    "resolvedAt": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "Info",
+        "Warning",
+        "Critical"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "Active",
+        "Resolved",
+        "Ignored"
+      ],
+      "type": "string"
+    },
+    "triggeredAt": {
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "RiskAlert"
+}

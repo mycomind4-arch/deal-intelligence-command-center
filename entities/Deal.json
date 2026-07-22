@@ -1,0 +1,142 @@
+{
+  "properties": {
+    "arv": {
+      "type": "number"
+    },
+    "asIsValue": {
+      "type": "number"
+    },
+    "closingPlaybook": {
+      "type": "string"
+    },
+    "counterpartyProfile": {
+      "type": "string"
+    },
+    "dealHealthScore": {
+      "type": "number"
+    },
+    "dealName": {
+      "type": "string"
+    },
+    "dealType": {
+      "enum": [
+        "RealEstate",
+        "BusinessAcquisition",
+        "B2BContract",
+        "Partnership",
+        "Other"
+      ],
+      "type": "string"
+    },
+    "dealValue": {
+      "type": "number"
+    },
+    "executionPlan": {
+      "type": "string"
+    },
+    "expectedCloseDate": {
+      "type": "string"
+    },
+    "goNoGoVerdict": {
+      "enum": [
+        "Go",
+        "NoGo",
+        "Pending"
+      ],
+      "type": "string"
+    },
+    "mortgageBalance": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "occupancy": {
+      "enum": [
+        "Owner",
+        "Tenant",
+        "Vacant"
+      ],
+      "type": "string"
+    },
+    "powerPosition": {
+      "type": "string"
+    },
+    "priority": {
+      "enum": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "type": "string"
+    },
+    "propertyAddress": {
+      "type": "string"
+    },
+    "propertyType": {
+      "type": "string"
+    },
+    "repairCosts": {
+      "type": "number"
+    },
+    "riskScore": {
+      "type": "number"
+    },
+    "sellerMotivation": {
+      "type": "string"
+    },
+    "sellerName": {
+      "type": "string"
+    },
+    "sellerUrgency": {
+      "enum": [
+        "Low",
+        "Medium",
+        "High",
+        "Desperate"
+      ],
+      "type": "string"
+    },
+    "stage": {
+      "enum": [
+        "Lead",
+        "Triage",
+        "Analysis",
+        "Negotiation",
+        "Structuring",
+        "Closing",
+        "PostClose",
+        "Killed",
+        "Completed"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "Active",
+        "Stalled",
+        "Killed",
+        "Completed"
+      ],
+      "type": "string"
+    },
+    "termSheet": {
+      "type": "string"
+    },
+    "triageScore": {
+      "type": "number"
+    },
+    "triageVerdict": {
+      "enum": [
+        "KILL",
+        "PROCEED",
+        "ANALYZE"
+      ],
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "Deal"
+}

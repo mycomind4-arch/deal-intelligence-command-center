@@ -1,0 +1,64 @@
+{
+  "properties": {
+    "dealId": {
+      "type": "string"
+    },
+    "dependencies": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "dueDate": {
+      "type": "string"
+    },
+    "killSwitchReason": {
+      "type": "string"
+    },
+    "killSwitchTriggered": {
+      "type": "boolean"
+    },
+    "kpiActual": {
+      "type": "string"
+    },
+    "kpiStatus": {
+      "enum": [
+        "Green",
+        "Yellow",
+        "Red"
+      ],
+      "type": "string"
+    },
+    "kpiTarget": {
+      "type": "string"
+    },
+    "milestone": {
+      "type": "boolean"
+    },
+    "priority": {
+      "enum": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "Todo",
+        "InProgress",
+        "Blocked",
+        "Done",
+        "Killed"
+      ],
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "DealTask"
+}

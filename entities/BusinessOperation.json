@@ -1,0 +1,43 @@
+{
+  "properties": {
+    "actionItems": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "driveDocId": {
+      "type": "string"
+    },
+    "metrics": {
+      "type": "string"
+    },
+    "operationType": {
+      "enum": [
+        "CEOBrief",
+        "CFOReport",
+        "PipelineReview",
+        "MarketingAudit",
+        "CapacityCheck",
+        "OwnerReview",
+        "WeeklyMomentum",
+        "CapitalReview"
+      ],
+      "type": "string"
+    },
+    "scheduledDate": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "Scheduled",
+        "InProgress",
+        "Completed"
+      ],
+      "type": "string"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "BusinessOperation"
+}

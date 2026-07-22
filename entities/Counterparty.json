@@ -1,0 +1,75 @@
+{
+  "properties": {
+    "attachmentPattern": {
+      "type": "string"
+    },
+    "batnaStrength": {
+      "enum": [
+        "Strong",
+        "Moderate",
+        "Weak",
+        "Unknown"
+      ],
+      "type": "string"
+    },
+    "cognitiveBiases": {
+      "type": "string"
+    },
+    "dealId": {
+      "type": "string"
+    },
+    "decisionAuthority": {
+      "enum": [
+        "Ultimate",
+        "Influencer",
+        "Gatekeeper",
+        "Unknown"
+      ],
+      "type": "string"
+    },
+    "dominantEmotion": {
+      "type": "string"
+    },
+    "fearDrivers": {
+      "type": "string"
+    },
+    "greedDrivers": {
+      "type": "string"
+    },
+    "influenceStrategy": {
+      "type": "string"
+    },
+    "motivation": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "negotiationStrategy": {
+      "type": "string"
+    },
+    "pressureProfile": {
+      "type": "string"
+    },
+    "role": {
+      "enum": [
+        "Seller",
+        "Buyer",
+        "Partner",
+        "Lender",
+        "Agent",
+        "Other"
+      ],
+      "type": "string"
+    },
+    "statusNeeds": {
+      "type": "string"
+    },
+    "trustVelocity": {
+      "type": "number"
+    }
+  },
+  "type": "object",
+  "required": [],
+  "name": "Counterparty"
+}

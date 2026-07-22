@@ -1,0 +1,44 @@
+{
+  "name": "Weekly CEO Brief",
+  "description": "Runs every Monday at 9am PT. Triggers the Self-Employed Edge OS CEO module \u2014 reviews active deals, assesses pipeline health, identifies stalled deals, and generates a CEO brief saved to Google Drive Business Operations folder.",
+  "trigger": {
+    "condition": null,
+    "config": {
+      "trigger_type": "scheduled",
+      "events": [],
+      "schedule_mode": "recurring",
+      "cron_expression": "0 9 * * 1",
+      "one_time_date": null,
+      "timezone": "America/Los_Angeles",
+      "interval_value": null,
+      "interval_unit": null,
+      "interval_anchor": null,
+      "ends_type": "never",
+      "ends_on_date": null,
+      "ends_after_count": null
+    }
+  },
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "weekly_ceo_brief",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "ceo_brief": {
+          "call": "invoke_superagent_step",
+          "with": {
+            "message": "WEEKLY CEO BRIEF \u2014 Self-Employed Edge OS Module 1\n\nRun the CEO Weekly Brief for the Deal Intelligence Command Center. Do the following:\n\n1. Read all active Deals from the Deal entity (status = Active). Summarize: total active deals, total deal value, pipeline stage distribution, and any deals that have been in the same stage for more than 14 days (stalled).\n\n2. Read all active RiskAlerts (status = Active). Flag any Critical severity alerts.\n\n3. Read all DealTasks that are Blocked or have Red KPI status.\n\n4. Generate a CEO Weekly Brief with these sections:\n   - PIPELINE SUMMARY: Number of deals, total value, by stage\n   - STALLED DEALS: Any deals not progressing, with recommended actions\n   - CRITICAL RISKS: Any Critical alerts requiring attention\n   - BLOCKED TASKS: Tasks that need unblocking\n   - THIS WEEK'S PRIORITIES: Top 3 actions to move deals forward\n\n5. Save the brief as a BusinessOperation entity (operationType = CEOBrief, status = Completed) with the content in the content field and action items in the actionItems field.\n\n6. Create a Google Doc with the brief content and save it to the Business Operations folder on Google Drive (folder ID: 1arBCdAQRncXw4Bvr3v9IKod4tyCvO5u8).\n\n7. Report the summary to me with the key findings and this week's top 3 priorities."
+          },
+          "then": "end",
+          "x-base44": {
+            "title": "CEO Weekly Brief",
+            "description": "Monday 9am pipeline review"
+          }
+        }
+      }
+    ]
+  }
+}
